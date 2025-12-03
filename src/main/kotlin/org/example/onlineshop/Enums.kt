@@ -1,0 +1,36 @@
+package org.example.onlineshop
+
+enum class PaymentMethod {
+    UZCARD, HUMO, PAYME, CASH
+}
+
+enum class OrderStatus {
+    PENDING, DELIVERED, FINISHED, CANCELLED
+}
+
+enum class UserRole {
+    ADMIN, USER
+}
+
+enum class PaymentStatus {
+    PENDING, COMPLETED, FAILED
+}
+
+
+enum class ErrorCodes(val code: Long) {
+
+    CATEGORY_NAME_ALREADY_EXISTS(100),
+    CATEGORY_NOT_FOUND(101),
+    EMAIL_ALREADY_EXISTS(102),
+
+    USERNAME_ALREADY_EXISTS(103),
+    USER_NOT_FOUND(104),
+    USER_ALREADY_EXISTS(105),
+    PRODUCT_NAME_ALREADY_EXISTS(200),
+    PRODUCT_NOT_FOUND(201),
+    PASSWORD_IS_INCORRECT(106),
+    NOT_LOGGED_IN_EXCEPTION(107),
+    PENDING_ORDER_NOT_FOUND(300),
+    FORBIDDEN(301)
+
+}
